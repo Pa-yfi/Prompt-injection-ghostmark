@@ -133,7 +133,6 @@ def from_binary(s: str) -> str:
     return ''.join(chr(int(b, 2)) for b in s.split())
 
 print(from_binary("01000001 01001001"))   # -> AI
-print(from_binary("01100001 01101100"))   # -> al
 ```
 
 ---
